@@ -182,8 +182,8 @@ package "Ocaml99" {
   opam-version: "2.0"
   version: "~dev"
   synopsis: ""
-  maintainer: "Yansy <14977542+AntiKnot@users.noreply.github.com>"
-  authors: "Yansy <14977542+AntiKnot@users.noreply.github.com>"
+  maintainer: "Yansy"
+  authors: "Yansy"
   license: ""
   homepage: ""
   bug-reports: ""
@@ -195,7 +195,7 @@ package "Ocaml99" {
     [make]
   ]
   install: [make "install"]
-  dev-repo: "git+https://"
+  dev-repo: "git+https://github.com/AntiKnot/Ocaml-99problems.git"
   url {
     src: "git+https://github.com/AntiKnot/Ocaml-99problems.git#main"
   }
